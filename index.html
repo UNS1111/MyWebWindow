@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نافذة عرض كود متقدمة</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>مشروع نافذة عرض الكود</h1>
+        <p>اكتب كود HTML وCSS وJavaScript وشاهد النتيجة مباشرة</p>
+    </header>
+
+    <div class="editor-section">
+        <div class="editor">
+            <h2>HTML</h2>
+            <textarea id="htmlCode" placeholder="اكتب كود HTML هنا"></textarea>
+        </div>
+
+        <div class="editor">
+            <h2>CSS</h2>
+            <textarea id="cssCode" placeholder="اكتب كود CSS هنا"></textarea>
+        </div>
+
+        <div class="editor">
+            <h2>JavaScript</h2>
+            <textarea id="jsCode" placeholder="اكتب كود JS هنا"></textarea>
+        </div>
+    </div>
+
+    <button id="runBtn">تشغيل الكود</button>
+
+    <section class="output-section">
+        <h2>النتيجة</h2>
+        <iframe id="output"></iframe>
+    </section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
